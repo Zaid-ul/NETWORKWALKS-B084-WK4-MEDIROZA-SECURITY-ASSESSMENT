@@ -1,0 +1,20 @@
+# Keep confidential Networkwalks evidence out of the public portfolio.
+*.pdf
+*.sql
+*.hash
+*.pot
+*.tar.gz
+*.zip
+*.html
+*.txt
+*.png
+*.jpg
+*.jpeg
+*.webp
+restricted/
+submission/
+evidence/
+logs/
+notes/
+report/
+.env
